@@ -6,7 +6,7 @@ Branches being created should have the following format:
 
 #Example
 
-`chore/111504508/deploy-base-application`
+`chore/111500000/deploy-base-application`
 
 The story type indicates the context of the branch and should be written in full and with lowercase letters:
 
